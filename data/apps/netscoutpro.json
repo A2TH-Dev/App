@@ -8,13 +8,29 @@
     "description_en": "NetScout Pro scans nearby WiFi networks, scores the security of the one you're connected to, detects possible fake (evil twin) networks and suspicious new access points, and includes a speed test, DNS check, router port scanner, and signal heatmap — all based on information WiFi networks already broadcast publicly, never by cracking or intercepting anyone's traffic.",
     "category": "Utilitas & Jaringan",
     "category_en": "Utilities & Networking",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "minAndroid": "8.0 (Oreo)",
     "sizeMb": 5.88,
     "repo": "A2TH-Dev/netscoutpro",
-    "releaseTag": "v1.0.3",
-    "apkFile": "NetScout-Pro_v1.0.3.apk",
+    "releaseTag": "v1.0.4",
+    "apkFile": "NetScout-Pro_v1.0.4.apk",
     "changelog": [
+        {
+            "version": "1.0.4",
+            "date": "2026-12-07",
+            "category": "Akurasi & Privasi",
+            "notes": [
+                "🛡️ Audit keamanan lebih teliti: peringatan bila router masih menerima enkripsi lama (TKIP), penanda mode transisi WPA2/WPA3, dan lebar channel Wi-Fi 7 (320 MHz) kini terbaca benar",
+                "🚨 Deteksi jaringan tiruan (evil twin) jauh lebih sedikit salah alarm; Rogue AP Alert benar-benar berhenti saat dimatikan, dan riwayat access point dibatasi 90 hari",
+                "🧹 Tombol baru \"Hapus data tersimpan\" di Pengaturan untuk menghapus riwayat jaringan yang diingat aplikasi",
+                "📡 Rekomendasi channel 2.4GHz kini memperhitungkan channel yang saling tumpang tindih, dan grafiknya ikut disesuaikan",
+                "⚡ Uji Kecepatan lebih akurat dan bisa dibatalkan; Ping kini berjalan lewat WiFi (tidak lari ke data seluler)",
+                "🗺️ Heatmap: tombol Urungkan titik terakhir, warna sesuai ambang sinyal di seluruh aplikasi, dan pesan bila belum ada sinyal untuk direkam",
+                "🔒 Layar izin kini punya tautan Kebijakan Privasi dan pilihan \"Lanjut tanpa izin\" untuk membuka Pengaturan",
+                "📶 Pengaturan menampilkan status pemeriksaan latar belakang (Android membatasi pemindaian saat aplikasi tertutup)",
+                "🛠️ Perbaikan kecil: nama WiFi yang panjang tidak lagi mendorong ikon \"terhubung\" keluar kartu, perbaikan ekspor, dan notifikasi sinyal lemah kini membuka aplikasi saat diketuk"
+            ]
+        },
         {
             "version": "1.0.3",
             "date": "2026-10-12",
@@ -60,6 +76,22 @@
         }
     ],
     "changelog_en": [
+        {
+            "version": "1.0.4",
+            "date": "2026-12-07",
+            "category": "Accuracy & Privacy",
+            "notes": [
+                "🛡️ More thorough security audit: a warning when the router still accepts legacy encryption (TKIP), a marker for WPA2/WPA3 transition mode, and Wi-Fi 7 (320 MHz) channel width now reads correctly",
+                "🚨 Far fewer false alarms from evil twin detection; Rogue AP Alert now truly stops when turned off, and access point history is limited to 90 days",
+                "🧹 New \"Clear stored data\" button in Settings to delete the network history the app remembers",
+                "📡 2.4GHz channel recommendation now accounts for overlapping channels, and the chart follows the same logic",
+                "⚡ Speed Test is more accurate and can be cancelled; Ping now runs over Wi-Fi (no longer falls back to mobile data)",
+                "🗺️ Heatmap: Undo last point, colours that match the signal thresholds used across the app, and a message when there is no signal to record",
+                "🔒 The permission screen now links to the Privacy Policy and offers \"Continue without permission\" to open Settings",
+                "📶 Settings shows the status of background checks (Android limits scanning while the app is closed)",
+                "🛠️ Small fixes: long Wi-Fi names no longer push the \"connected\" icon out of the card, export fixes, and the weak-signal notification now opens the app when tapped"
+            ]
+        },
         {
             "version": "1.0.3",
             "date": "2026-10-12",
@@ -124,7 +156,7 @@
         "dataCollectedIntro": "NetScout Pro membaca informasi jaringan WiFi yang memang sudah disiarkan secara publik oleh access point di sekitar (nama jaringan, kekuatan sinyal, channel, jenis keamanan) — informasi yang sama yang bisa dilihat perangkat lain mana pun di sekitar. Aplikasi ini tidak memiliki fitur cracking, injection, atau bypass keamanan apa pun, dan tidak pernah bisa melihat password WiFi siapa pun. Aplikasi tidak memiliki server backend, jadi hasil pemindaian jaringanmu tidak pernah diunggah ke server kami.",
         "dataCollectedList": [
             "Lokasi perkiraan/tepat — diwajibkan oleh sistem Android agar hasil pemindaian WiFi bisa dibaca aplikasi mana pun (bukan untuk melacak lokasi Anda; NetScout Pro tidak mengirim data lokasi ke mana pun)",
-            "Informasi jaringan WiFi (SSID, BSSID, kekuatan sinyal, channel, jenis keamanan) dan info koneksi (alamat IP, gateway, DNS) — diproses sepenuhnya di perangkat untuk fitur Scanner, Audit Keamanan, dan Heatmap. Daftar jaringan favorit, riwayat sinyal, dan sesi Heatmap disimpan hanya secara lokal di perangkat",
+            "Informasi jaringan WiFi (SSID, BSSID, kekuatan sinyal, channel, jenis keamanan) dan info koneksi (alamat IP, gateway, DNS) — diproses sepenuhnya di perangkat untuk fitur Scanner, Audit Keamanan, dan Heatmap. Daftar jaringan favorit, riwayat sinyal, dan sesi Heatmap disimpan hanya secara lokal di perangkat. Jika Rogue AP Alert diaktifkan, aplikasi juga menyimpan secara lokal daftar alamat perangkat keras (BSSID) access point yang pernah terlihat dalam 90 hari terakhir (maksimal 2.000 entri) agar bisa mengenali access point yang baru muncul; daftar ini tidak dikirim ke mana pun dan dikosongkan saat fitur dimatikan",
             "Uji jaringan yang kamu jalankan sendiri — Uji Kecepatan memakai server Cloudflare, sedangkan Ping dan Benchmark DNS menghubungi server DNS publik (Google, Cloudflare, Quad9, OpenDNS, AdGuard). Seperti koneksi internet biasa, server tujuan melihat alamat IP kamu; tidak ada data lain yang dikirim. Pemindai port hanya terhubung ke router (gateway) di jaringanmu sendiri",
             "Data diagnostik & statistik penggunaan (Firebase Analytics, Crashlytics, Performance Monitoring) — log error, model perangkat, versi Android dan aplikasi, serta interaksi dasar dengan aplikasi; tidak berisi nama WiFi, BSSID, atau password. Bisa dimatikan kapan saja lewat Setelan → \"Kirim data diagnostik anonim\"",
             "Advertising ID dan data iklan (Google AdMob) — ID iklan, perkiraan lokasi dari alamat IP, interaksi dengan iklan, dan informasi diagnostik SDK iklan, dipakai untuk menampilkan iklan banner serta mencegah penipuan iklan"
@@ -159,9 +191,10 @@
                 "use": "Peringatan Sinyal Lemah dan Rogue Access Point Alert (keduanya bisa dimatikan di Setelan)"
             }
         ],
-        "permissionsNote": "Semua fitur pemindaian jaringan bisa dipakai tanpa NetScout Pro pernah terhubung ke jaringan yang dipindai — aplikasi hanya membaca sinyal yang disiarkan publik, sama seperti cara kerja aplikasi WiFi analyzer manapun.",
+        "permissionsNote": "Semua fitur pemindaian jaringan bisa dipakai tanpa NetScout Pro pernah terhubung ke jaringan yang dipindai — aplikasi hanya membaca sinyal yang disiarkan publik, sama seperti cara kerja aplikasi WiFi analyzer manapun. NetScout Pro tidak meminta izin lokasi latar belakang. Pemeriksaan berkala di latar belakang (Peringatan Sinyal Lemah dan Rogue Access Point Alert) bergantung pada pembatasan Android terhadap pemindaian WiFi saat aplikasi tertutup, sehingga tidak selalu berjalan. Jika izin lokasi belum diberikan, kamu tetap bisa membuka Setelan dan halaman kebijakan privasi ini dari dalam aplikasi.",
         "dataDeletionIntro": "NetScout Pro tidak memiliki server backend untuk menyimpan hasil pemindaian jaringan, riwayat sinyal, atau pengaturan kamu — semuanya tersimpan lokal di perangkat. Cara menghapus semua data lokal aplikasi adalah dengan meng-uninstall aplikasi dari perangkatmu, atau memilih Hapus Data di Setelan Android → Aplikasi → NetScout Pro.",
         "dataDeletionList": [
+            "Untuk menghapus riwayat jaringan yang diingat aplikasi tanpa meng-uninstall, buka Setelan → Hapus data tersimpan. Ini menghapus daftar access point yang dikenal, peringatan Rogue AP, dan riwayat sinyal. Sesi Heatmap dihapus dari tab Heatmap, dan jaringan favorit dilepas dari daftar favorit. Mematikan Rogue AP Alert juga menghapus daftar access point yang dikenal.",
             "Untuk mereset Advertising ID yang dipakai AdMob, buka Setelan Android → Google → Iklan → Setel Ulang ID Iklan.",
             "Untuk menghentikan pengiriman data diagnostik, matikan \"Kirim data diagnostik anonim\" di Setelan dalam aplikasi. Untuk mengubah atau mencabut persetujuan iklan, buka Setelan → Opsi Privasi Iklan (tersedia bila persetujuan diwajibkan di wilayahmu).",
             "Data yang sudah dikirim ke Firebase atau Google AdMob dikelola oleh Google; ikuti tautan kebijakan privasi di bagian 03.",

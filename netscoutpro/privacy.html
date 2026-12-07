@@ -167,7 +167,7 @@
           <div class="flex items-center gap-unit-md text-on-surface-variant/60">
             <span class="font-label-sm text-label-sm uppercase tracking-tighter">NetScout Pro</span>
             <span class="w-1 h-1 rounded-full bg-outline"></span>
-            <span class="font-label-sm text-label-sm">Terakhir diperbarui: 2026-10-29</span>
+            <span class="font-label-sm text-label-sm">Terakhir diperbarui: 2026-12-07</span>
           </div>
         </header>
 
@@ -191,7 +191,7 @@
             <p class="font-body-lg text-body-lg text-on-surface-variant mb-unit-md">NetScout Pro membaca informasi jaringan WiFi yang memang sudah disiarkan secara publik oleh access point di sekitar (nama jaringan, kekuatan sinyal, channel, jenis keamanan) — informasi yang sama yang bisa dilihat perangkat lain mana pun di sekitar. Aplikasi ini tidak memiliki fitur cracking, injection, atau bypass keamanan apa pun, dan tidak pernah bisa melihat password WiFi siapa pun. Aplikasi tidak memiliki server backend, jadi hasil pemindaian jaringanmu tidak pernah diunggah ke server kami.</p>
             <ul class="list-disc pl-6 font-body-md text-body-md text-on-surface-variant space-y-1 mb-unit-md">
               <li>Lokasi perkiraan/tepat — diwajibkan oleh sistem Android agar hasil pemindaian WiFi bisa dibaca aplikasi mana pun (bukan untuk melacak lokasi Anda; NetScout Pro tidak mengirim data lokasi ke mana pun)</li>
-              <li>Informasi jaringan WiFi (SSID, BSSID, kekuatan sinyal, channel, jenis keamanan) dan info koneksi (alamat IP, gateway, DNS) — diproses sepenuhnya di perangkat untuk fitur Scanner, Audit Keamanan, dan Heatmap. Daftar jaringan favorit, riwayat sinyal, dan sesi Heatmap disimpan hanya secara lokal di perangkat</li>
+              <li>Informasi jaringan WiFi (SSID, BSSID, kekuatan sinyal, channel, jenis keamanan) dan info koneksi (alamat IP, gateway, DNS) — diproses sepenuhnya di perangkat untuk fitur Scanner, Audit Keamanan, dan Heatmap. Daftar jaringan favorit, riwayat sinyal, dan sesi Heatmap disimpan hanya secara lokal di perangkat. Jika Rogue AP Alert diaktifkan, aplikasi juga menyimpan secara lokal daftar alamat perangkat keras (BSSID) access point yang pernah terlihat dalam 90 hari terakhir (maksimal 2.000 entri) agar bisa mengenali access point yang baru muncul; daftar ini tidak dikirim ke mana pun dan dikosongkan saat fitur dimatikan</li>
               <li>Uji jaringan yang kamu jalankan sendiri — Uji Kecepatan memakai server Cloudflare, sedangkan Ping dan Benchmark DNS menghubungi server DNS publik (Google, Cloudflare, Quad9, OpenDNS, AdGuard). Seperti koneksi internet biasa, server tujuan melihat alamat IP kamu; tidak ada data lain yang dikirim. Pemindai port hanya terhubung ke router (gateway) di jaringanmu sendiri</li>
               <li>Data diagnostik & statistik penggunaan (Firebase Analytics, Crashlytics, Performance Monitoring) — log error, model perangkat, versi Android dan aplikasi, serta interaksi dasar dengan aplikasi; tidak berisi nama WiFi, BSSID, atau password. Bisa dimatikan kapan saja lewat Setelan → "Kirim data diagnostik anonim"</li>
               <li>Advertising ID dan data iklan (Google AdMob) — ID iklan, perkiraan lokasi dari alamat IP, interaksi dengan iklan, dan informasi diagnostik SDK iklan, dipakai untuk menampilkan iklan banner serta mencegah penipuan iklan</li>
@@ -228,12 +228,13 @@
                 </tbody>
               </table>
             </div>
-            <p class="font-body-sm text-body-sm text-on-surface-variant mb-unit-lg">Semua fitur pemindaian jaringan bisa dipakai tanpa NetScout Pro pernah terhubung ke jaringan yang dipindai — aplikasi hanya membaca sinyal yang disiarkan publik, sama seperti cara kerja aplikasi WiFi analyzer manapun.</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mb-unit-lg">Semua fitur pemindaian jaringan bisa dipakai tanpa NetScout Pro pernah terhubung ke jaringan yang dipindai — aplikasi hanya membaca sinyal yang disiarkan publik, sama seperti cara kerja aplikasi WiFi analyzer manapun. NetScout Pro tidak meminta izin lokasi latar belakang. Pemeriksaan berkala di latar belakang (Peringatan Sinyal Lemah dan Rogue Access Point Alert) bergantung pada pembatasan Android terhadap pemindaian WiFi saat aplikasi tertutup, sehingga tidak selalu berjalan. Jika izin lokasi belum diberikan, kamu tetap bisa membuka Setelan dan halaman kebijakan privasi ini dari dalam aplikasi.</p>
           </section>
           <section>
             <h3 class="font-headline-md text-headline-md text-on-surface mb-unit-md flex items-center gap-unit-sm"><span class="text-primary opacity-50">05</span> Cara Menghapus Data Anda</h3>
             <p class="font-body-lg text-body-lg text-on-surface-variant mb-unit-md">NetScout Pro tidak memiliki server backend untuk menyimpan hasil pemindaian jaringan, riwayat sinyal, atau pengaturan kamu — semuanya tersimpan lokal di perangkat. Cara menghapus semua data lokal aplikasi adalah dengan meng-uninstall aplikasi dari perangkatmu, atau memilih Hapus Data di Setelan Android → Aplikasi → NetScout Pro.</p>
             <ul class="list-disc pl-6 font-body-md text-body-md text-on-surface-variant space-y-1 mb-unit-md">
+              <li>Untuk menghapus riwayat jaringan yang diingat aplikasi tanpa meng-uninstall, buka Setelan → Hapus data tersimpan. Ini menghapus daftar access point yang dikenal, peringatan Rogue AP, dan riwayat sinyal. Sesi Heatmap dihapus dari tab Heatmap, dan jaringan favorit dilepas dari daftar favorit. Mematikan Rogue AP Alert juga menghapus daftar access point yang dikenal.</li>
               <li>Untuk mereset Advertising ID yang dipakai AdMob, buka Setelan Android → Google → Iklan → Setel Ulang ID Iklan.</li>
               <li>Untuk menghentikan pengiriman data diagnostik, matikan "Kirim data diagnostik anonim" di Setelan dalam aplikasi. Untuk mengubah atau mencabut persetujuan iklan, buka Setelan → Opsi Privasi Iklan (tersedia bila persetujuan diwajibkan di wilayahmu).</li>
               <li>Data yang sudah dikirim ke Firebase atau Google AdMob dikelola oleh Google; ikuti tautan kebijakan privasi di bagian 03.</li>
