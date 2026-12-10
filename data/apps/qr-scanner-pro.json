@@ -1,97 +1,133 @@
 {
-  "id": "qr-scanner-pro",
-  "slug": "qr-scanner-pro",
-  "name": "QR Scanner Pro",
-  "tagline": "Scan QR & barcode secepat kedip, plus proteksi anti-phishing.",
-  "tagline_en": "Blazing-fast QR & barcode scanning, with built-in anti-phishing protection.",
-  "description": "QR Scanner Pro bukan cuma pemindai QR biasa — kenali juga barcode produk (EAN/UPC, Code128/39), scan kartu nama pakai OCR langsung jadi QR kontak, dan generate massal dari file CSV buat badge atau tiket acara. Sebelum kamu buka link hasil scan, aplikasi otomatis memeriksa pola mencurigakan dulu (proteksi \"quishing\"). Pemindaian dan riwayat diproses langsung di HP dan tersimpan lokal (isi riwayat dienkripsi) — tanpa akun, dan isi QR yang kamu scan tidak pernah dikirim ke server pengembang.",
-  "description_en": "QR Scanner Pro is more than a plain QR reader — it also recognizes product barcodes (EAN/UPC, Code128/39), scans business cards via OCR straight into a contact QR, and bulk-generates QR codes from a CSV file for event badges or tickets. Before you open a link from a scan, it automatically checks for suspicious patterns first (anti-\"quishing\" protection). Scanning and history are processed on your device and stay local (history contents are encrypted) — no account, and the QR contents you scan are never sent to the developer's servers.",
-  "category": "Utilitas & Produktivitas",
-  "category_en": "Utilities & Productivity",
-  "version": "1.0.2",
-  "minAndroid": "8.0 (Oreo)",
-  "sizeMb": 15,
-  "repo": "A2TH-Dev/qrscannerpro",
-  "releaseTag": "v1.0.2",
-  "apkFile": "QR-Scanner-Pro_v1.0.2.apk",
-  "accent": "#0D9488",
-  "features": [
-    "Scan multi-format: QR, barcode produk (EAN/UPC), Code128/39",
-    "Peringatan keamanan URL sebelum buka link hasil scan",
-    "Scan kartu nama (OCR) langsung jadi QR kontak",
-    "Generate massal dari CSV buat badge & tiket acara",
-    "Aksi cepat dari hasil scan: sambungkan WiFi, simpan kontak, telepon, SMS, email, peta, kalender",
-    "Kunci riwayat dengan sidik jari/PIN, isi riwayat terenkripsi di perangkat"
-  ],
-  "features_en": [
-    "Multi-format scanning: QR, product barcodes (EAN/UPC), Code128/39",
-    "URL safety check before opening scanned links",
-    "Business card scan (OCR) straight to a contact QR",
-    "Bulk CSV generator for event badges & tickets",
-    "Quick actions from a scan: connect to WiFi, save contacts, call, SMS, email, maps, calendar",
-    "History lock with fingerprint/PIN, history contents encrypted on your device"
-  ],
-  "playStoreUrl": "https://play.google.com/store/apps/details?id=id.a2thdev.qrscannerpro",
-  "privacy": {
-    "dataCollectedIntro": "QR Scanner Pro tidak memiliki sistem akun/login dan tidak mengirim isi QR, riwayat, atau foto kamu ke server milik pengembang. Data yang diproses aplikasi:",
-    "dataCollectedList": [
-      "Akses Kamera — dipakai hanya untuk memindai QR code secara langsung dan memotret kartu nama (scan kartu nama/OCR). Gambar diproses di perangkat (on-device) dan tidak disimpan atau diunggah ke mana pun",
-      "Riwayat Pindai/Buat QR — konten yang kamu pindai atau buat (teks/URL/WiFi, dsb.) disimpan secara lokal di perangkat memakai database internal aplikasi. Isi riwayat dienkripsi di perangkat (AES-256, kunci dilindungi Android Keystore) dan tidak pernah dikirim ke server pengembang. Bisa dihapus kapan saja lewat menu \"Hapus Semua\" di halaman Riwayat",
-      "Akses Galeri (opsional) — hanya saat kamu memilih gambar dari galeri untuk dipindai, atau saat menambahkan logo kustom ke QR code yang kamu buat",
-      "Penyimpanan (Android 9 ke bawah) — untuk menyimpan hasil QR code yang kamu buat ke galeri foto perangkat dan file ekspor riwayat ke folder Unduhan/QRScannerPro",
-      "Kunci riwayat (opsional) — kalau kamu mengaktifkannya, verifikasi memakai sidik jari/wajah atau PIN/pola perangkat. Verifikasi dilakukan sepenuhnya oleh Android; aplikasi tidak menerima, melihat, atau menyimpan data biometrik kamu",
-      "Aksi cepat hasil scan — saat kamu menekan tombol seperti Telepon, SMS, Email, Peta, Kalender, Simpan Kontak, atau Sambungkan WiFi, isi QR diserahkan ke aplikasi sistem terkait atas perintahmu. Tidak ada aksi yang berjalan otomatis",
-      "Pembelian Premium (opsional) — kalau kamu membeli fitur Premium (QR Berpassword, ekspor PDF, widget, bebas iklan), transaksi pembayaran diproses sepenuhnya oleh Google Play Billing. Kami tidak pernah menerima atau menyimpan data kartu/metode pembayaran kamu — hanya status \"sudah/belum membeli\" yang disimpan lokal di perangkat",
-      "Identifier Iklan (Advertising ID) & data teknis perangkat — dikumpulkan oleh Google Mobile Ads SDK (AdMob) untuk menampilkan & mengukur iklan (tidak untuk pengguna Premium), lihat bagian 03",
-      "Data diagnostik, analitik, dan laporan error — dikumpulkan layanan Google: Firebase Analytics dan Performance Monitoring (aktif hanya setelah persetujuan/consent mengizinkan; berisi peristiwa penggunaan, ID instalasi, metrik performa, metadata perangkat, dan alamat IP untuk memetakan negara), Firebase Crashlytics (laporan crash: jejak crash, status aplikasi, metadata perangkat, ID instalasi; selalu aktif), dan Google ML Kit (diagnostik dan performa; isi QR dan foto tidak dikirim)"
+    "id": "qr-scanner-pro",
+    "slug": "qr-scanner-pro",
+    "name": "QR Scanner Pro",
+    "tagline": "Scan QR & barcode secepat kedip, plus proteksi anti-phishing.",
+    "tagline_en": "Blazing-fast QR & barcode scanning, with built-in anti-phishing protection.",
+    "description": "QR Scanner Pro bukan cuma pemindai QR biasa — kenali juga barcode produk (EAN/UPC, Code128/39), scan kartu nama pakai OCR langsung jadi QR kontak, dan generate massal dari file CSV buat badge atau tiket acara. Sebelum kamu buka link hasil scan, aplikasi otomatis memeriksa pola mencurigakan dulu (proteksi \"quishing\"). Pemindaian dan riwayat diproses langsung di HP dan tersimpan lokal (isi riwayat dienkripsi) — tanpa akun, dan isi QR yang kamu scan tidak pernah dikirim ke server pengembang.",
+    "description_en": "QR Scanner Pro is more than a plain QR reader — it also recognizes product barcodes (EAN/UPC, Code128/39), scans business cards via OCR straight into a contact QR, and bulk-generates QR codes from a CSV file for event badges or tickets. Before you open a link from a scan, it automatically checks for suspicious patterns first (anti-\"quishing\" protection). Scanning and history are processed on your device and stay local (history contents are encrypted) — no account, and the QR contents you scan are never sent to the developer's servers.",
+    "category": "Utilitas & Produktivitas",
+    "category_en": "Utilities & Productivity",
+    "version": "1.0.3",
+    "minAndroid": "8.0 (Oreo)",
+    "sizeMb": 15,
+    "repo": "A2TH-Dev/qrscannerpro",
+    "releaseTag": "v1.0.3",
+    "apkFile": "QR-Scanner-Pro_v1.0.3.apk",
+    "changelog": [
+        {
+            "version": "1.0.3",
+            "date": "2026-12-10",
+            "category": "Keamanan, Stabilitas & Kepatuhan",
+            "notes": [
+                "🔒 Riwayat lebih terlindungi: konfigurasi widget tidak lagi menampilkan riwayat saat Kunci Riwayat aktif, membagikan QR tidak lagi menyimpannya ke galeri publik, dan QR Berpassword tampil sebagai label bergembok di daftar riwayat",
+                "📷 Scan lebih andal: perbaikan potensi crash saat keluar dari layar Scan, sheet hasil tidak lagi muncul berulang selama kode masih di depan kamera, resolusi analisis lebih tinggi untuk barcode kecil, dan scan dari galeri tidak lagi berat atau gagal pada foto beresolusi sangat besar",
+                "🔊 Hasil scan pertama kini langsung dibacakan saat Mode Aksesibilitas aktif",
+                "💎 Pengaturan kini punya pintu masuk Upgrade Premium / Hapus Iklan; tombol Tonton Iklan tidak lagi menggantung saat offline atau consent ditolak, dan alur pembelian lebih stabil",
+                "📢 Iklan lebih tertata: iklan layar penuh hanya tampil saat meninggalkan layar Scan, lebar banner menyesuaikan tablet dan layar lipat, serta inisialisasi iklan tidak lagi memperlambat pembukaan aplikasi",
+                "⚡ Lebih lancar: membuka Riwayat besar dan mengganti warna atau gaya QR berkali-kali tidak lagi membuat tampilan tersendat",
+                "🗂️ Kartu nama dan format data lebih akurat: nama seperti \"Vincent\" tidak lagi dikira perusahaan, hasil pindaian lama tidak menimpa yang baru, QR kontak dan acara kalender lebih kompatibel dengan aplikasi lain, dan jaringan WiFi enterprise (EAP) tidak lagi diperlakukan sebagai WPA2 biasa",
+                "🌐 Teks peringatan URL dan label format barcode kini mengikuti bahasa sistem; Pengaturan bisa di-scroll, keyboard tidak lagi menutupi kolom isian, dan tampilan mengikuti layar penuh (edge-to-edge)",
+                "🛠️ Perbaikan kecil: area sentuh pilihan warna lebih besar, penyimpanan gambar/file lebih aman (tidak meninggalkan file kosong bila gagal), hasil PDF lebih halus, ekspor CSV lebih rapi, ukuran aplikasi lebih kecil, dan persetujuan analitik kini mengikuti pilihan di formulir consent"
+            ]
+        }
     ],
-    "dataCollectedNote": "Riwayat sengaja dikecualikan dari cloud backup otomatis Android demi privasi — tersedia ekspor/impor manual (JSON/CSV) lewat menu Riwayat kalau kamu ingin memindahkan data waktu ganti perangkat. File ekspor berisi teks biasa (tidak terenkripsi) dan bisa memuat data sensitif seperti password WiFi — simpan dan bagikan dengan hati-hati.",
-    "dataUsage": "Data riwayat scan/generate pada bagian 01 diproses hanya di perangkat kamu, semata-mata untuk menjalankan fitur scan/generate yang kamu buka langsung. QR Scanner Pro tidak membangun profil pengguna dari riwayat tersebut dan tidak menjualnya. Data iklan (lihat bagian 03) dipakai oleh Google sesuai kebijakan privasi Google sendiri. Data analitik dan laporan error dipakai hanya untuk memahami penggunaan, mengukur performa, dan memperbaiki bug.",
-    "dataSharing": [
-      "QR Scanner Pro tidak memiliki server sendiri — riwayat pindai/generate kamu tidak pernah diunggah ke infrastruktur kami.",
-      "Menampilkan iklan lewat Google Mobile Ads (Google AdMob). Google, sebagai penyedia iklan pihak ketiga, bisa mengumpulkan Advertising ID, informasi teknis perangkat, perkiraan lokasi, dan data interaksi iklan untuk keperluan personalisasi & pengukuran iklan, sesuai kebijakan privasi Google. Pengguna Premium tidak melihat iklan. Kamu bisa mengatur ulang pilihan consent (GDPR/UK) kapan saja lewat menu Pengaturan > Kelola Consent Iklan di dalam aplikasi. Detail lengkap: <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>.",
-      "Analitik, performa, dan laporan error lewat Google Firebase (Analytics, Performance Monitoring, Crashlytics) serta diagnostik Google ML Kit. Data ini dikirim ke Google sebagai penyedia layanan dan tidak berisi isi QR, riwayat, atau foto kamu. Firebase Analytics dan Performance Monitoring baru aktif setelah persetujuan (consent) mengizinkan; Crashlytics selalu aktif. Lihat <a class=\"text-primary hover:underline\" href=\"https://firebase.google.com/support/privacy\">firebase.google.com/support/privacy</a>.",
-      "Pembelian Premium diproses oleh Google Play Billing — data pembayaran (metode bayar, kartu, dsb.) ditangani sepenuhnya oleh Google Play, tidak pernah melewati atau disimpan oleh QR Scanner Pro maupun pengembang."
+    "changelog_en": [
+        {
+            "version": "1.0.3",
+            "date": "2026-12-10",
+            "category": "Security, Stability & Compliance",
+            "notes": [
+                "🔒 History is better protected: the widget configuration no longer shows history while History Lock is on, sharing a QR no longer saves it to the public gallery, and Password QR codes appear as a locked label in the history list",
+                "📷 More reliable scanning: fixed a possible crash when leaving the Scan screen, the result sheet no longer reappears repeatedly while the code is still in front of the camera, higher analysis resolution for small barcodes, and gallery scanning no longer struggles or fails on very high-resolution photos",
+                "🔊 The first scan result is now read aloud right away when Accessibility Mode is on",
+                "💎 Settings now has an Upgrade Premium / Remove Ads entry; the Watch Ad button no longer hangs when offline or when consent is declined, and the purchase flow is more stable",
+                "📢 Tidier ads: full-screen ads only appear when you leave the Scan screen, banner width adapts to tablets and foldables, and ad initialization no longer slows down app launch",
+                "⚡ Smoother: opening a large History and changing QR colours or styles repeatedly no longer makes the screen stutter",
+                "🗂️ More accurate business cards and data formats: names like \"Vincent\" are no longer mistaken for a company, old scan results no longer overwrite new ones, contact and calendar-event QR codes are more compatible with other apps, and enterprise (EAP) WiFi is no longer treated as plain WPA2",
+                "🌐 URL warning text and barcode format labels now follow the system language; Settings can scroll, the keyboard no longer covers input fields, and the layout is edge-to-edge",
+                "🛠️ Small fixes: larger touch area for colour choices, safer image/file saving (no empty files left behind on failure), smoother PDF output, tidier CSV export, a smaller app size, and analytics consent now follows the choice made in the consent form"
+            ]
+        }
     ],
-    "permissions": [
-      {
-        "name": "Kamera",
-        "use": "Memindai QR code secara langsung dan memotret kartu nama"
-      },
-      {
-        "name": "Penyimpanan (maks. Android 9)",
-        "use": "Menyimpan QR code hasil generate ke galeri dan file ekspor riwayat ke folder Unduhan"
-      },
-      {
-        "name": "Biometrik / kunci layar (opsional)",
-        "use": "Hanya untuk fitur kunci riwayat. Verifikasi dilakukan oleh Android; aplikasi tidak menerima data biometrik"
-      },
-      {
-        "name": "Internet, Akses Status Jaringan, Akses Status WiFi",
-        "use": "Diperlukan untuk memuat iklan (Google AdMob), pembelian Premium (Google Play), serta analitik dan laporan error (Firebase)"
-      }
+    "accent": "#0D9488",
+    "features": [
+        "Scan multi-format: QR, barcode produk (EAN/UPC), Code128/39",
+        "Peringatan keamanan URL sebelum buka link hasil scan",
+        "Scan kartu nama (OCR) langsung jadi QR kontak",
+        "Generate massal dari CSV buat badge & tiket acara",
+        "Aksi cepat dari hasil scan: sambungkan WiFi, simpan kontak, telepon, SMS, email, peta, kalender",
+        "Kunci riwayat dengan sidik jari/PIN, isi riwayat terenkripsi di perangkat"
     ],
-    "permissionsNote": "Aplikasi ini memakai Google Mobile Ads (AdMob) sebagai penyedia iklan, dengan Google User Messaging Platform (UMP) untuk mengelola persetujuan (consent) GDPR/UK. Iklan dan Firebase Analytics/Performance Monitoring baru diaktifkan setelah persetujuan mengizinkan — kebijakan privasi & data yang dikumpulkan mengikuti Google, bukan pihak ketiga lain.",
-    "dataDeletionIntro": "QR Scanner Pro tidak memiliki server backend, sehingga tidak ada data riwayat yang tersimpan di luar perangkatmu untuk kami hapus. Cara menghapus SEMUA data lokal aplikasi (termasuk riwayat scan/generate, kunci enkripsi riwayat & status consent iklan) adalah dengan meng-uninstall aplikasi dari perangkatmu, atau menghapus riwayat lewat menu \"Hapus Semua\" di halaman Riwayat.",
-    "dataDeletionList": [
-      "Iklan di aplikasi ini disediakan Google Mobile Ads (AdMob) — untuk melihat/menghapus data iklan yang dikumpulkan Google atau menonaktifkan personalisasi iklan, kunjungi <a class=\"text-primary hover:underline\" href=\"https://adssettings.google.com\">adssettings.google.com</a>, atau ubah pilihan consent GDPR/UK kapan saja lewat menu Pengaturan > Kelola Consent Iklan di dalam aplikasi.",
-      "Riwayat pembelian Premium dikelola lewat akun Google Play kamu sendiri (Play Store > Menu > Pembayaran & langganan).",
-      "Data analitik dan laporan error dikelola Google Firebase. Untuk meminta penghapusan data yang terkait perangkatmu, hubungi kami di a2thdev@gmail.com dengan menyebutkan model perangkat dan versi aplikasi."
+    "features_en": [
+        "Multi-format scanning: QR, product barcodes (EAN/UPC), Code128/39",
+        "URL safety check before opening scanned links",
+        "Business card scan (OCR) straight to a contact QR",
+        "Bulk CSV generator for event badges & tickets",
+        "Quick actions from a scan: connect to WiFi, save contacts, call, SMS, email, maps, calendar",
+        "History lock with fingerprint/PIN, history contents encrypted on your device"
     ],
-    "contactName": "Tri Nofri Andi (A2TH-Dev)",
-    "contactEmail": "a2thdev@gmail.com"
-  },
-  "icon": "asset/icon.png",
-  "screenshots": [
-    "asset/1.png",
-    "asset/2.png",
-    "asset/3.png",
-    "asset/4.png",
-    "asset/5.png",
-    "asset/6.png",
-    "asset/7.png",
-    "asset/8.png"
-  ],
-  "banner": "asset/banner.png",
-  "order": 5
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=id.a2thdev.qrscannerpro",
+    "privacy": {
+        "dataCollectedIntro": "QR Scanner Pro tidak memiliki sistem akun/login dan tidak mengirim isi QR, riwayat, atau foto kamu ke server milik pengembang. Data yang diproses aplikasi:",
+        "dataCollectedList": [
+            "Akses Kamera — dipakai hanya untuk memindai QR code secara langsung dan memotret kartu nama (scan kartu nama/OCR). Gambar diproses di perangkat (on-device) dan tidak disimpan atau diunggah ke mana pun",
+            "Riwayat Pindai/Buat QR — konten yang kamu pindai atau buat (teks/URL/WiFi, dsb.) disimpan secara lokal di perangkat memakai database internal aplikasi. Isi riwayat dienkripsi di perangkat (AES-256, kunci dilindungi Android Keystore) dan tidak pernah dikirim ke server pengembang. Bisa dihapus kapan saja lewat menu \"Hapus Semua\" di halaman Riwayat",
+            "Akses Galeri (opsional) — hanya saat kamu memilih gambar dari galeri untuk dipindai, atau saat menambahkan logo kustom ke QR code yang kamu buat",
+            "Penyimpanan (Android 9 ke bawah) — untuk menyimpan hasil QR code yang kamu buat ke galeri foto perangkat dan file ekspor riwayat ke folder Unduhan/QRScannerPro. Saat kamu memakai tombol Bagikan, gambar QR disiapkan di penyimpanan sementara aplikasi (bukan galeri publik) dan dibersihkan otomatis dalam 24 jam",
+            "Kunci riwayat (opsional) — kalau kamu mengaktifkannya, verifikasi memakai sidik jari/wajah atau PIN/pola perangkat. Kunci ini juga melindungi daftar riwayat yang bisa dipilih di konfigurasi widget. Verifikasi dilakukan sepenuhnya oleh Android; aplikasi tidak menerima, melihat, atau menyimpan data biometrik kamu",
+            "Aksi cepat hasil scan — saat kamu menekan tombol seperti Telepon, SMS, Email, Peta, Kalender, Simpan Kontak, atau Sambungkan WiFi, isi QR diserahkan ke aplikasi sistem terkait atas perintahmu. Tidak ada aksi yang berjalan otomatis",
+            "Pembelian Premium (opsional) — kalau kamu membeli fitur Premium (QR Berpassword, ekspor PDF, widget, bebas iklan), transaksi pembayaran diproses sepenuhnya oleh Google Play Billing. Kami tidak pernah menerima atau menyimpan data kartu/metode pembayaran kamu — hanya status \"sudah/belum membeli\" yang disimpan lokal di perangkat. Fitur Premium juga bisa dibuka satu kali dengan menonton iklan berhadiah (rewarded)",
+            "Identifier Iklan (Advertising ID) & data teknis perangkat — dikumpulkan oleh Google Mobile Ads SDK (AdMob) untuk menampilkan & mengukur iklan (tidak untuk pengguna Premium), lihat bagian 03",
+            "Data diagnostik, analitik, dan laporan error — dikumpulkan layanan Google: Firebase Analytics dan Performance Monitoring (aktif hanya setelah persetujuan/consent mengizinkan; di wilayah yang mewajibkan, juga hanya bila izin penyimpanan/akses data di perangkat diberikan; berisi peristiwa penggunaan, ID instalasi, metrik performa, metadata perangkat, dan alamat IP untuk memetakan negara), Firebase Crashlytics (laporan crash dan catatan galat non-fatal: jejak crash, status aplikasi, metadata perangkat, ID instalasi; selalu aktif; catatan galat hanya memuat label dan jenis galat, tidak pernah isi QR), dan Google ML Kit (diagnostik dan performa; isi QR dan foto tidak dikirim)"
+        ],
+        "dataCollectedNote": "Riwayat sengaja dikecualikan dari cloud backup otomatis Android demi privasi — tersedia ekspor/impor manual (JSON/CSV) lewat menu Riwayat kalau kamu ingin memindahkan data waktu ganti perangkat. File ekspor berisi teks biasa (tidak terenkripsi) dan bisa memuat data sensitif seperti password WiFi — simpan dan bagikan dengan hati-hati.",
+        "dataUsage": "Data riwayat scan/generate pada bagian 01 diproses hanya di perangkat kamu, semata-mata untuk menjalankan fitur scan/generate yang kamu buka langsung. QR Scanner Pro tidak membangun profil pengguna dari riwayat tersebut dan tidak menjualnya. Data iklan (lihat bagian 03) dipakai oleh Google sesuai kebijakan privasi Google sendiri. Data analitik dan laporan error dipakai hanya untuk memahami penggunaan, mengukur performa, dan memperbaiki bug. Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun.",
+        "dataSharing": [
+            "QR Scanner Pro tidak memiliki server sendiri — riwayat pindai/generate kamu tidak pernah diunggah ke infrastruktur kami.",
+            "Menampilkan iklan lewat Google Mobile Ads (Google AdMob). Google, sebagai penyedia iklan pihak ketiga, bisa mengumpulkan Advertising ID, informasi teknis perangkat, perkiraan lokasi, dan data interaksi iklan untuk keperluan personalisasi & pengukuran iklan, sesuai kebijakan privasi Google. Pengguna Premium tidak melihat iklan. Kamu bisa mengatur ulang pilihan consent (GDPR/UK) kapan saja lewat menu Pengaturan > Kelola Consent Iklan di dalam aplikasi. Detail lengkap: <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/technologies/ads\">policies.google.com/technologies/ads</a>.",
+            "Analitik, performa, dan laporan error lewat Google Firebase (Analytics, Performance Monitoring, Crashlytics) serta diagnostik Google ML Kit. Data ini dikirim ke Google sebagai penyedia layanan dan tidak berisi isi QR, riwayat, atau foto kamu. Firebase Analytics dan Performance Monitoring baru aktif setelah persetujuan (consent) mengizinkan — di wilayah yang mewajibkan (mis. EEA/UK), juga hanya bila izin penyimpanan/akses data di perangkat dalam formulir persetujuan diberikan; Crashlytics selalu aktif. Lihat <a class=\"text-primary hover:underline\" href=\"https://firebase.google.com/support/privacy\">firebase.google.com/support/privacy</a>.",
+            "Pembelian Premium diproses oleh Google Play Billing, serta permintaan ulasan dan pembaruan aplikasi lewat Google Play (Play Core) — data pembayaran (metode bayar, kartu, dsb.) ditangani sepenuhnya oleh Google Play, tidak pernah melewati atau disimpan oleh QR Scanner Pro maupun pengembang."
+        ],
+        "permissions": [
+            {
+                "name": "Kamera",
+                "use": "Memindai QR code secara langsung dan memotret kartu nama"
+            },
+            {
+                "name": "Penyimpanan (maks. Android 9)",
+                "use": "Menyimpan QR code hasil generate ke galeri dan file ekspor riwayat ke folder Unduhan"
+            },
+            {
+                "name": "Biometrik / kunci layar (opsional)",
+                "use": "Hanya untuk fitur kunci riwayat. Verifikasi dilakukan oleh Android; aplikasi tidak menerima data biometrik"
+            },
+            {
+                "name": "Internet, Akses Status Jaringan, Akses Status WiFi",
+                "use": "Diperlukan untuk memuat iklan (Google AdMob), pembelian Premium (Google Play), serta analitik dan laporan error (Firebase)"
+            }
+        ],
+        "permissionsNote": "Aplikasi ini memakai Google Mobile Ads (AdMob) sebagai penyedia iklan, dengan Google User Messaging Platform (UMP) untuk mengelola persetujuan (consent) GDPR/UK. Iklan dan Firebase Analytics/Performance Monitoring baru diaktifkan setelah persetujuan mengizinkan — kebijakan privasi & data yang dikumpulkan mengikuti Google, bukan pihak ketiga lain. Aplikasi tidak meminta izin kontak, lokasi, atau akses ke seluruh galeri.",
+        "dataDeletionIntro": "QR Scanner Pro tidak memiliki server backend, sehingga tidak ada data riwayat yang tersimpan di luar perangkatmu untuk kami hapus. Cara menghapus SEMUA data lokal aplikasi (termasuk riwayat scan/generate, kunci enkripsi riwayat & status consent iklan) adalah dengan meng-uninstall aplikasi dari perangkatmu, atau menghapus riwayat lewat menu \"Hapus Semua\" di halaman Riwayat.",
+        "dataDeletionList": [
+            "Iklan di aplikasi ini disediakan Google Mobile Ads (AdMob) — untuk melihat/menghapus data iklan yang dikumpulkan Google atau menonaktifkan personalisasi iklan, kunjungi <a class=\"text-primary hover:underline\" href=\"https://adssettings.google.com\">adssettings.google.com</a>, atau ubah pilihan consent GDPR/UK kapan saja lewat menu Pengaturan > Kelola Consent Iklan di dalam aplikasi.",
+            "Riwayat pembelian Premium dikelola lewat akun Google Play kamu sendiri (Play Store > Menu > Pembayaran & langganan).",
+            "Data analitik dan laporan error dikelola Google Firebase. Untuk meminta penghapusan data yang terkait perangkatmu, hubungi kami di a2thdev@gmail.com dengan menyebutkan model perangkat dan versi aplikasi."
+        ],
+        "contactName": "Tri Nofri Andi (A2TH-Dev)",
+        "contactEmail": "a2thdev@gmail.com"
+    },
+    "icon": "asset/icon.png",
+    "screenshots": [
+        "asset/1.png",
+        "asset/2.png",
+        "asset/3.png",
+        "asset/4.png",
+        "asset/5.png",
+        "asset/6.png",
+        "asset/7.png",
+        "asset/8.png"
+    ],
+    "banner": "asset/banner.png",
+    "order": 5
 }

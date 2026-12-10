@@ -22,7 +22,7 @@
 <meta name="twitter:title" content="QR Scanner Pro — APK Bench"/>
 <meta name="twitter:description" content="Blazing-fast QR & barcode scanning, with built-in anti-phishing protection."/>
 <meta name="twitter:image" content="https://a2th-dev.github.io/App/qr-scanner-pro/asset/banner.webp"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"QR Scanner Pro","description":"Blazing-fast QR & barcode scanning, with built-in anti-phishing protection.","applicationCategory":"Utilities & Productivity","operatingSystem":"Android 8.0 (Oreo)+","softwareVersion":"1.0.2","fileSize":"15MB","url":"https://a2th-dev.github.io/App/en/qr-scanner-pro/","image":"https://a2th-dev.github.io/App/qr-scanner-pro/asset/banner.webp","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"QR Scanner Pro","description":"Blazing-fast QR & barcode scanning, with built-in anti-phishing protection.","applicationCategory":"Utilities & Productivity","operatingSystem":"Android 8.0 (Oreo)+","softwareVersion":"1.0.3","fileSize":"15MB","url":"https://a2th-dev.github.io/App/en/qr-scanner-pro/","image":"https://a2th-dev.github.io/App/qr-scanner-pro/asset/banner.webp","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <style>
   @layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}}
   ::-webkit-scrollbar{display:none;}
@@ -181,7 +181,7 @@
             </div>
           </div>
           <div class="flex flex-wrap gap-unit-sm">
-            <span class="px-unit-sm py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">info</span> v1.0.2</span>
+            <span class="px-unit-sm py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">info</span> v1.0.3</span>
             <span class="px-unit-sm py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">android</span> Android 8.0 (Oreo)+</span>
             <span class="px-unit-sm py-1 rounded bg-surface-container-high text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">database</span> 15 MB</span>
             
@@ -295,7 +295,35 @@
         </div>
       </div>
 
-      
+      <!-- Changelog -->
+      <div class="mb-32 reveal">
+        <div class="flex items-center gap-unit-sm mb-unit-lg">
+          <div class="h-[1px] w-8 bg-primary"></div>
+          <span class="text-label-md font-label-md text-primary uppercase tracking-[0.2em]">What's New</span>
+        </div>
+        <div class="max-w-2xl">
+          <div class="relative pl-unit-xl pb-unit-lg last:pb-0">
+            <div class="absolute left-0 top-1 w-3 h-3 rounded-full bg-primary"></div>
+            <div class="absolute left-[5px] top-4 bottom-0 w-[2px] bg-surface-container-highest last:hidden"></div>
+            <div class="flex items-center gap-unit-sm mb-unit-xs flex-wrap">
+              <span class="text-body-md font-body-md text-on-surface font-semibold">v1.0.3</span>
+              <span class="text-label-sm font-label-sm text-primary bg-primary/10 px-unit-sm py-[2px] rounded-full">Latest</span>
+              <span class="text-label-sm font-label-sm text-on-surface-variant">2026-12-10</span>
+            </div>
+            <ul class="list-disc pl-5 space-y-1">
+              <li class="text-body-sm font-body-sm text-on-surface-variant">🔒 History is better protected: the widget configuration no longer shows history while History Lock is on, sharing a QR no longer saves it to the public gallery, and Password QR codes appear as a locked label in the history list</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">📷 More reliable scanning: fixed a possible crash when leaving the Scan screen, the result sheet no longer reappears repeatedly while the code is still in front of the camera, higher analysis resolution for small barcodes, and gallery scanning no longer struggles or fails on very high-resolution photos</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">🔊 The first scan result is now read aloud right away when Accessibility Mode is on</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">💎 Settings now has an Upgrade Premium / Remove Ads entry; the Watch Ad button no longer hangs when offline or when consent is declined, and the purchase flow is more stable</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">📢 Tidier ads: full-screen ads only appear when you leave the Scan screen, banner width adapts to tablets and foldables, and ad initialization no longer slows down app launch</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">⚡ Smoother: opening a large History and changing QR colours or styles repeatedly no longer makes the screen stutter</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">🗂️ More accurate business cards and data formats: names like "Vincent" are no longer mistaken for a company, old scan results no longer overwrite new ones, contact and calendar-event QR codes are more compatible with other apps, and enterprise (EAP) WiFi is no longer treated as plain WPA2</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">🌐 URL warning text and barcode format labels now follow the system language; Settings can scroll, the keyboard no longer covers input fields, and the layout is edge-to-edge</li>
+              <li class="text-body-sm font-body-sm text-on-surface-variant">🛠️ Small fixes: larger touch area for colour choices, safer image/file saving (no empty files left behind on failure), smoother PDF output, tidier CSV export, a smaller app size, and analytics consent now follows the choice made in the consent form</li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
       <!-- Specs -->
       <div class="relative">
@@ -308,7 +336,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-unit-md">
             <div class="p-unit-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-center gap-unit-md">
               <div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary text-[20px]">info</span></div>
-              <div><div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Version</div><div class="text-body-md font-body-md text-on-surface">1.0.2</div></div>
+              <div><div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Version</div><div class="text-body-md font-body-md text-on-surface">1.0.3</div></div>
             </div>
             <div class="p-unit-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-center gap-unit-md">
               <div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary text-[20px]">android</span></div>
@@ -320,7 +348,7 @@
             </div>
             <div class="p-unit-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex items-center gap-unit-md">
               <div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-primary text-[20px]">update</span></div>
-              <div><div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Last Updated</div><div class="text-body-md font-body-md text-on-surface">2026-12-07</div></div>
+              <div><div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Last Updated</div><div class="text-body-md font-body-md text-on-surface">2026-12-10</div></div>
             </div>
           </div>
         </div>
