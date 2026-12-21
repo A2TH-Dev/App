@@ -8,12 +8,12 @@
   "description_en": "NitroPurge clears junk, duplicate, and large files, resizes photos, and keeps an eye on your storage and app usage — all from one lightweight dashboard with ads you can remove through Upgrade Pro.",
   "category": "Utilitas",
   "category_en": "Utilities",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "minAndroid": "8.0 (Oreo)",
   "sizeMb": 15.0,
   "repo": "A2TH-Dev/nitropurge",
-  "releaseTag": "v1.1.7",
-  "apkFile": "Nitro-Purge_v1.1.7.apk",
+  "releaseTag": "v1.1.8",
+  "apkFile": "Nitro-Purge_v1.1.8.apk",
   "changelog": [
     {
       "version": "1.1.8",
@@ -255,8 +255,7 @@
     "asset/4.png",
     "asset/5.png",
     "asset/6.png",
-    "asset/7.png",
-    "asset/8.png"
+    "asset/7.png"
   ],
   "banner": "asset/banner.png",
   "order": 1
