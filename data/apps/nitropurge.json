@@ -4,8 +4,8 @@
   "name": "Nitro Purge",
   "tagline": "Pembersih Android yang ringan, tanpa drama.",
   "tagline_en": "A lightweight Android cleaner, without the fuss.",
-  "description": "NitroPurge membersihkan file sampah, mengubah ukuran foto, menghapus duplikat kontak, dan mengunci aplikasi sensitif dengan PIN — semua dari satu dashboard ringan dengan iklan yang bisa dihilangkan lewat Upgrade Pro.",
-  "description_en": "NitroPurge clears junk files, resizes photos, removes duplicate contacts, and locks sensitive apps with a PIN — all from one lightweight dashboard with ads you can remove through Upgrade Pro.",
+  "description": "NitroPurge membersihkan file sampah, file duplikat, dan file besar, mengubah ukuran foto, serta memantau penyimpanan dan penggunaan aplikasi — semua dari satu dashboard ringan dengan iklan yang bisa dihilangkan lewat Upgrade Pro.",
+  "description_en": "NitroPurge clears junk, duplicate, and large files, resizes photos, and keeps an eye on your storage and app usage — all from one lightweight dashboard with ads you can remove through Upgrade Pro.",
   "category": "Utilitas",
   "category_en": "Utilities",
   "version": "1.1.7",
@@ -15,6 +15,17 @@
   "releaseTag": "v1.1.7",
   "apkFile": "Nitro-Purge_v1.1.7.apk",
   "changelog": [
+    {
+      "version": "1.1.8",
+      "date": "2026-12-21",
+      "category": "Izin Lebih Sedikit & Junk Cleaner Lebih Rapi",
+      "notes": [
+        "🔒 Fitur Kontak Duplikat dihapus, sehingga izin membaca dan mengubah kontak tidak lagi diminta",
+        "🔒 Fitur App Lock (pengunci aplikasi) dihapus, sehingga layanan aksesibilitas dan izin biometrik tidak lagi dipakai. Data PIN lama otomatis dibersihkan dari perangkat",
+        "🗂️ Hasil Junk Cleaner kini berupa dropdown per kategori sehingga halaman tidak memanjang ke bawah",
+        "⚡ Penghapusan file .tmp dan .log lebih cepat: pilihan manual lebih dari 10 file kini langsung dihapus permanen, dalam jumlah kecil tetap bisa dipulihkan"
+      ]
+    },
     {
       "version": "1.1.7",
       "date": "2026-10-29",
@@ -81,6 +92,17 @@
     }
   ],
   "changelog_en": [
+    {
+      "version": "1.1.8",
+      "date": "2026-12-21",
+      "category": "Fewer Permissions & Tidier Junk Cleaner",
+      "notes": [
+        "🔒 The Duplicate Contacts feature was removed, so the permissions to read and edit contacts are no longer requested",
+        "🔒 The App Lock feature was removed, so the accessibility service and biometric permission are no longer used. Old PIN data is cleaned from the device automatically",
+        "🗂️ Junk Cleaner results are now a dropdown per category so the page no longer runs long",
+        "⚡ Deleting .tmp and .log files is faster: manual selections of more than 10 files are now deleted permanently right away, small batches can still be restored"
+      ]
+    },
     {
       "version": "1.1.7",
       "date": "2026-10-29",
@@ -150,35 +172,29 @@
   "features": [
     "Storage Insights & pembersih niche (Screenshot, TikTok, Burst Photo, Bluetooth)",
     "Trash manager & pemampat foto",
-    "Penggabung kontak duplikat",
-    "App lock dengan proteksi brute-force",
     "Widget & pembersihan otomatis terjadwal"
   ],
   "features_en": [
     "Storage Insights & niche cleaners (Screenshots, TikTok, Burst Photo, Bluetooth)",
     "Trash manager & photo compressor",
-    "Duplicate contact merger",
-    "App lock with brute-force protection",
     "Scheduled widgets & auto-cleanup"
   ],
   "playStoreUrl": "https://play.google.com/store/apps/details?id=id.a2thdev.nitropurge.free",
   "privacy": {
-    "dataCollectedIntro": "Nitro Purge dibangun dengan prinsip <strong>local-first</strong>. Aplikasi ini tidak memiliki server backend, sehingga file, foto, dan kontak kamu tidak pernah diunggah ke internet. Satu-satunya data yang keluar dari perangkat adalah data iklan (Google AdMob) serta laporan error dan analitik tanpa nama (Firebase), seperti dijelaskan di bagian 03. Data berikut diakses di perangkat kamu untuk menjalankan fitur yang kamu pilih:",
+    "dataCollectedIntro": "Nitro Purge dibangun dengan prinsip <strong>local-first</strong>. Aplikasi ini tidak memiliki server backend, sehingga file dan foto kamu tidak pernah diunggah ke internet. Satu-satunya data yang keluar dari perangkat adalah data iklan (Google AdMob) serta laporan error dan analitik tanpa nama (Firebase), seperti dijelaskan di bagian 03. Data berikut diakses di perangkat kamu untuk menjalankan fitur yang kamu pilih:",
     "dataCollectedList": [
       "File & media (untuk Junk Cleaner, Large File Finder, Duplicate Finder, Photo Compressor, Video Cleaner, App Leftover Finder, Screenshot & Screen Recording Cleaner, Stale Downloads Cleaner, TikTok Video Cleaner, Bluetooth File Cleaner, Burst Photo Cleaner)",
       "Statistik penggunaan aplikasi (untuk Usage Insights / Screen Time dan App Manager)",
-      "Kontak (khusus fitur Duplicate Contacts)",
       "Notifikasi aktif (khusus fitur Notification Cleaner — isi notifikasi tidak dibaca untuk tujuan lain)",
-      "Data biometrik untuk App Lock ditangani sepenuhnya oleh sistem Android (<code>BiometricPrompt</code>); Nitro Purge sendiri tidak pernah menyimpan data biometrik apapun",
       "Advertising ID / Device ID, perkiraan lokasi (diturunkan dari alamat IP - Nitro Purge tidak meminta izin lokasi), dan alamat IP — dipakai oleh Google AdMob untuk menampilkan iklan selama kamu belum membeli Upgrade Pro (lihat bagian 03)",
-      "Laporan error (crash), diagnostik performa, dan interaksi aplikasi tanpa nama lewat Firebase (Crashlytics, Performance Monitoring, Analytics) untuk menjaga stabilitas aplikasi — baru aktif setelah persetujuan (consent) diselesaikan, dan tidak berisi isi file, foto, atau kontak kamu"
+      "Laporan error (crash), diagnostik performa, dan interaksi aplikasi tanpa nama lewat Firebase (Crashlytics, Performance Monitoring, Analytics) untuk menjaga stabilitas aplikasi — baru aktif setelah persetujuan (consent) diselesaikan, dan tidak berisi isi file atau foto kamu"
     ],
     "dataCollectedNote": "Setelah membeli <strong>Upgrade Pro</strong> (in-app purchase sekali beli), aplikasi berhenti meminta dan menampilkan iklan (laporan error Firebase tetap mengikuti pilihan persetujuanmu). Halaman utama juga menjalankan pemindaian ringan otomatis (Storage Insights) untuk menampilkan estimasi ukuran file besar & duplikat begitu aplikasi dibuka — proses ini sepenuhnya lokal, tidak ada data yang dikirim kemanapun.",
-    "dataUsage": "Data file, media, kontak, notifikasi, dan statistik penggunaan pada bagian 01 diproses <strong>hanya di perangkat kamu</strong>, semata-mata untuk menjalankan fitur pembersihan, analisis penyimpanan, atau keamanan yang kamu buka secara langsung. Nitro Purge tidak membangun profil pengguna, tidak menjual data, dan tidak menggunakan data tersebut untuk tujuan lain di luar fitur yang bersangkutan. Satu-satunya pengecualian adalah data yang dipakai Google AdMob untuk menampilkan iklan banner, interstitial, rewarded, dan app-open selama kamu belum membeli Upgrade Pro — dijelaskan lebih lanjut di bagian 03. Nitro Purge tidak ditujukan untuk anak-anak. Pembelian Upgrade Pro diproses oleh Google Play; Nitro Purge tidak menerima data kartu atau pembayaranmu.",
+    "dataUsage": "Data file, media, notifikasi, dan statistik penggunaan pada bagian 01 diproses <strong>hanya di perangkat kamu</strong>, semata-mata untuk menjalankan fitur pembersihan atau analisis penyimpanan yang kamu buka secara langsung. Nitro Purge tidak membangun profil pengguna, tidak menjual data, dan tidak menggunakan data tersebut untuk tujuan lain di luar fitur yang bersangkutan. Satu-satunya pengecualian adalah data yang dipakai Google AdMob untuk menampilkan iklan banner, interstitial, rewarded, dan app-open selama kamu belum membeli Upgrade Pro — dijelaskan lebih lanjut di bagian 03. Nitro Purge tidak ditujukan untuk anak-anak. Pembelian Upgrade Pro diproses oleh Google Play; Nitro Purge tidak menerima data kartu atau pembayaranmu.",
     "dataSharing": [
       "Nitro Purge menggunakan <strong>Google AdMob</strong> sebagai penyedia iklan. AdMob dipakai untuk menampilkan banner, interstitial, rewarded, dan app-open ads. Lewat SDK ini, Advertising ID/Device ID, perkiraan lokasi (dari alamat IP; tanpa izin lokasi), dan alamat IP dikirim ke Google AdMob untuk keperluan penayangan dan personalisasi iklan. Untuk pengguna di kawasan Uni Eropa (EEA), Inggris (UK), dan beberapa wilayah lain, Nitro Purge menampilkan formulir persetujuan (consent) sesuai kerangka kerja Google User Messaging Platform (UMP) sebelum iklan dipersonalisasi ditampilkan, dan kamu bisa mengubah pilihan tersebut kapan saja lewat menu <strong>Preferensi Iklan</strong> di halaman Pengaturan aplikasi. Kamu juga bisa menghentikan semua iklan secara permanen kapan saja dengan membeli <strong>Upgrade Pro</strong> di dalam aplikasi. Kebijakan privasi Google dapat dibaca di <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.",
       "Untuk stabilitas aplikasi, Nitro Purge memakai <strong>Firebase</strong> (Google): laporan error, diagnostik performa, dan interaksi aplikasi tanpa nama dikirim ke Google dan hanya diaktifkan setelah persetujuan (consent) di wilayah yang mewajibkannya. Kebijakan privasi: <a class=\"text-primary hover:underline\" href=\"https://firebase.google.com/support/privacy\">firebase.google.com/support/privacy</a>.",
-      "Di luar hal tersebut, tidak ada data lain (file, kontak, statistik pemakaian, dsb.) yang dibagikan ke pihak ketiga manapun oleh Nitro Purge."
+      "Di luar hal tersebut, tidak ada data lain (file, statistik pemakaian, dsb.) yang dibagikan ke pihak ketiga manapun oleh Nitro Purge."
     ],
     "permissions": [
       {
@@ -202,24 +218,12 @@
         "use": "Uninstall app langsung dari App Manager"
       },
       {
-        "name": "Kontak",
-        "use": "Fitur Duplicate Contacts: membaca seluruh kontak untuk mencari duplikat, dan mengubah/menghapus hanya setelah kamu menyetujui penggabungan (data kontak tidak pernah keluar perangkat)"
-      },
-      {
         "name": "Notifikasi",
         "use": "Notification Cleaner — tidak membaca isi notifikasi untuk tujuan lain"
       },
       {
         "name": "Pengaturan Optimasi Baterai",
         "use": "Fitur Optimasi Baterai: membuka daftar pengaturan baterai sistem agar kamu sendiri yang memilih aplikasi yang dikecualikan (tanpa izin khusus dan tanpa root)"
-      },
-      {
-        "name": "Layanan Aksesibilitas (Accessibility Service)",
-        "use": "App Lock / Privacy Guard — hanya mendeteksi <em>app apa</em> yang sedang di depan layar (event pergantian window) untuk memicu layar PIN; <strong>tidak</strong> membaca isi layar app lain (<code>canRetrieveWindowContent</code> dinonaktifkan)"
-      },
-      {
-        "name": "Biometrik",
-        "use": "App Lock via sidik jari/PIN, lewat <code>BiometricPrompt</code> sistem — data biometrik tidak disimpan aplikasi"
       },
       {
         "name": "Notification Listener",
@@ -235,7 +239,7 @@
       }
     ],
     "permissionsNote": "Setelah Upgrade Pro dibeli, aplikasi berhenti meminta dan menampilkan iklan. Izin internet tetap tercantum di manifest, dan komponen SDK iklan tetap diinisialisasi di latar belakang. Root Mode tidak membutuhkan izin Android apapun — fitur ini murni opsional, hanya muncul jika perangkat sudah di-root, dan aksi yang bisa dijalankan dibatasi ke daftar tetap (force-stop & bersihkan cache app, termasuk membersihkan cache semua app sekaligus), bukan perintah shell bebas.",
-    "dataDeletionIntro": "Nitro Purge tidak memiliki server backend, sehingga tidak ada data yang tersimpan di luar perangkatmu untuk kami hapus. Cara paling sederhana untuk menghapus SEMUA data lokal aplikasi (termasuk pengaturan, PIN App Lock, dan cache pemindaian) adalah meng-uninstall aplikasi dari perangkatmu.",
+    "dataDeletionIntro": "Nitro Purge tidak memiliki server backend, sehingga tidak ada data yang tersimpan di luar perangkatmu untuk kami hapus. Cara paling sederhana untuk menghapus SEMUA data lokal aplikasi (termasuk pengaturan dan cache pemindaian) adalah meng-uninstall aplikasi dari perangkatmu.",
     "dataDeletionList": [
       "Untuk mereset Advertising ID yang dipakai Google AdMob (lihat bagian 03), buka Setelan Android → Google → Iklan → Setel Ulang ID Iklan.",
       "Untuk menghentikan semua iklan tanpa uninstall, beli Upgrade Pro di dalam aplikasi."
