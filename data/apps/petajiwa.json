@@ -8,13 +8,22 @@
   "description_en": "Peta Jiwa is a complete self-analysis toolkit: natal chart & Human Design from your birth date, time, and location, a 5-trait personality test, face & fingerprint analysis, compatibility checks between two people, a daily journal with mood tracker, and Pomodoro focus sessions with calming melodies — all stored locally on your phone, no internet connection required.",
   "category": "Gaya Hidup",
   "category_en": "Lifestyle",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minAndroid": "8.0 (Oreo)",
-  "sizeMb": 6.39,
+  "sizeMb": 6.48,
   "repo": "A2TH-Dev/petajiwa",
-  "releaseTag": "v1.0.8",
-  "apkFile": "PetaJiwa-v1.0.8.apk",
+  "releaseTag": "v1.0.9",
+  "apkFile": "PetaJiwa-v1.0.9.apk",
   "changelog": [
+    {
+      "version": "1.0.9",
+      "date": "2026-12-23",
+      "category": "Privasi & Kepatuhan Kebijakan",
+      "notes": [
+        "🛡️ Fitur \"Pakai Lokasi HP Saat Ini\" dihapus; aplikasi tidak lagi meminta izin lokasi. Koordinat tempat lahir kini diisi manual untuk menghitung Peta Natal",
+        "📄 Kebijakan privasi diperbarui mengikuti perubahan ini"
+      ]
+    },
     {
       "version": "1.0.8",
       "date": "2026-10-05",
@@ -45,6 +54,15 @@
     }
   ],
   "changelog_en": [
+    {
+      "version": "1.0.9",
+      "date": "2026-12-23",
+      "category": "Privacy & Policy Compliance",
+      "notes": [
+        "🛡️ Removed the \"Use Current Phone Location\" feature; the app no longer requests location permission. Birth-place coordinates are now entered manually to calculate the Natal Chart",
+        "📄 Privacy policy updated to reflect this change"
+      ]
+    },
     {
       "version": "1.0.8",
       "date": "2026-10-05",
@@ -91,7 +109,7 @@
   "privacy": {
     "dataCollectedIntro": "Peta Jiwa dibangun dengan prinsip <strong>local-first</strong>. Aplikasi ini tidak memiliki server backend, sehingga tidak ada data pribadi yang pernah diunggah ke internet. Data berikut diakses untuk menjalankan fitur di dalam aplikasi:",
     "dataCollectedList": [
-      "Data lokasi (perkiraan & presisi) — untuk menghitung <em>natal chart</em> (peta astrologi kelahiran) berdasarkan koordinat tempat lahir atau lokasi kamu saat ini; diproses <strong>hanya di perangkat (on-device)</strong> dan tidak pernah dikirim ke server manapun",
+      "Koordinat tempat lahir (lintang & bujur) yang kamu isi sendiri — untuk menghitung <em>natal chart</em> (peta astrologi kelahiran); diproses <strong>hanya di perangkat (on-device)</strong> dan tidak pernah dikirim ke server manapun. Aplikasi tidak mengakses lokasi perangkatmu",
       "Nama dan tanggal lahir — untuk fitur analisis numerologi/astrologi, disimpan hanya secara lokal di perangkat",
       "Foto wajah (opsional) — untuk fitur analisis tertentu, disimpan hanya secara lokal di perangkat",
       "Catatan/entri jurnal pribadi — disimpan hanya secara lokal di perangkat",
@@ -106,13 +124,9 @@
       "Aplikasi menggunakan <strong>Google AdMob</strong> dan <strong>Google User Messaging Platform (UMP)</strong> untuk menampilkan iklan dan mengelola persetujuan iklan, termasuk untuk pengguna di wilayah EEA/UK (GDPR/UK). Lewat SDK ini, Advertising ID dapat dikumpulkan oleh Google untuk keperluan personalisasi dan pengukuran performa iklan, tunduk pada <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.",
       "Aplikasi menggunakan <strong>Firebase Crashlytics</strong> dan <strong>Firebase Performance Monitoring</strong> (Google) untuk memantau laporan crash & performa aplikasi (termasuk waktu loading). Data yang dikirim berupa log error teknis dan info perangkat (model, versi Android, versi aplikasi) — <strong>tidak pernah</strong> berisi nama, tanggal lahir, foto, atau isi jurnal kamu, tunduk pada <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.",
       "Aplikasi menggunakan <strong>Firebase Analytics</strong> (Google) untuk memahami statistik penggunaan aplikasi secara umum (jumlah pengguna, fitur yang dibuka). Pengumpulan Firebase Analytics, Crashlytics, dan Performance Monitoring baru dinyalakan setelah proses persetujuan (UMP) selesai. Untuk pengguna di wilayah yang mewajibkan persetujuan (misalnya EEA/UK), jika persetujuan tidak diberikan maka data ini tidak dikumpulkan. Pilihan ini dapat diubah kapan saja lewat menu <strong>Pengaturan Privasi & Iklan</strong> di dalam aplikasi (tampil bila persetujuan diwajibkan di wilayahmu).",
-      "Data lokasi, nama, tanggal lahir, foto wajah, dan jurnal tidak pernah dikirim, diunggah, atau disimpan di server kami maupun pihak ketiga manapun."
+      "Koordinat tempat lahir yang kamu isi, nama, tanggal lahir, foto wajah, dan jurnal tidak pernah dikirim, diunggah, atau disimpan di server kami maupun pihak ketiga manapun."
     ],
     "permissions": [
-      {
-        "name": "Lokasi (Perkiraan & Presisi)",
-        "use": "Menghitung natal chart berdasarkan koordinat tempat lahir atau lokasi saat ini — diproses sepenuhnya on-device"
-      },
       {
         "name": "Notifikasi",
         "use": "Mengirim pengingat terkait fitur di dalam aplikasi (misalnya pengingat Pomodoro dan Alarm Transit). Pengecekan Alarm Transit di latar belakang hanya berjalan jika kamu mengaktifkannya dan dihitung sepenuhnya di perangkat — tidak melibatkan pengumpulan data pribadi tambahan"
