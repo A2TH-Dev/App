@@ -8,13 +8,24 @@
   "description_en": "Catat Yuk automatically detects transactions the moment a notification arrives from your bank or e-wallet app, with auto-categorization that gets smarter from your manual corrections. You can also log entries by voice or by scanning a receipt (OCR). Includes per-category budgets, savings goals, debt/receivable tracking, a loan calculator, and a Wrapped-style yearly summary — everything stored locally on your phone, no server involved.",
   "category": "Keuangan",
   "category_en": "Finance",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minAndroid": "8.0 (Oreo)",
-  "sizeMb": 45.6,
+  "sizeMb": 46,
   "repo": "A2TH-Dev/catatyuk",
-  "releaseTag": "v1.0.5",
-  "apkFile": "Catat-Yuk_v1.0.5.apk",
+  "releaseTag": "v1.0.6",
+  "apkFile": "Catat-Yuk_v1.0.6.apk",
   "changelog": [
+    {
+      "version": "1.0.6",
+      "date": "2026-12-23",
+      "category": "Perbaikan & Penyempurnaan",
+      "notes": [
+        "🔔 Penjelasan yang lebih jelas sebelum meminta izin Akses Notifikasi",
+        "💳 Belanja dengan kartu kredit tidak lagi tercatat sebagai uang masuk",
+        "🧠 Deteksi notifikasi bank & e-wallet lebih lengkap, termasuk notifikasi dengan teks panjang",
+        "💎 Pembelian Pro lebih andal: koneksi tersambung ulang otomatis dan pembelian yang sudah dimiliki dipulihkan"
+      ]
+    },
     {
       "version": "1.0.5",
       "date": "2026-10-08",
@@ -96,6 +107,17 @@
     }
   ],
   "changelog_en": [
+    {
+      "version": "1.0.6",
+      "date": "2026-12-23",
+      "category": "Fixes & Refinements",
+      "notes": [
+        "🔔 Clearer explanation before asking for Notification Access",
+        "💳 Credit card purchases are no longer recorded as income",
+        "🧠 Better detection of bank & e-wallet notifications, including long-text ones",
+        "💎 More reliable Pro purchase: auto-reconnect and restore of already-owned purchases"
+      ]
+    },
     {
       "version": "1.0.5",
       "date": "2026-10-08",
@@ -200,7 +222,7 @@
       "Data biometrik untuk Kunci Aplikasi ditangani sepenuhnya oleh sistem Android (<code>BiometricPrompt</code>); Catat Yuk sendiri tidak pernah menyimpan data biometrik apapun",
       "Advertising ID — dipakai Google Mobile Ads SDK untuk menampilkan iklan pada versi gratis (lihat bagian 03)",
       "Data diagnostik teknis (crash log, performa aplikasi) — dipakai Firebase Crashlytics & Performance Monitoring untuk membantu kami menemukan & memperbaiki bug lebih cepat; tidak berisi data transaksi/keuangan kamu",
-      "Statistik penggunaan umum (Firebase Analytics) — dipakai untuk memahami penggunaan aplikasi secara garis besar (mis. jumlah sesi dan jenis perangkat). Hanya aktif setelah kamu memberi persetujuan lewat dialog privasi, dan tidak berisi isi transaksi atau data keuangan kamu"
+      "Statistik penggunaan umum (Firebase Analytics) — dipakai untuk memahami penggunaan aplikasi secara garis besar (mis. jumlah sesi dan jenis perangkat). Aktif otomatis; di wilayah yang menampilkan dialog privasi (Uni Eropa/Inggris) mengikuti status dialog tersebut. Data ini tidak berisi isi transaksi atau data keuangan kamu"
     ],
     "dataCollectedNote": "Setelah upgrade ke Pro (pembelian sekali bayar, bukan langganan), aplikasi berhenti total memuat/menampilkan iklan di semua layar. Karena Catat Yuk cuma 1 APK (bukan edisi Free/Pro terpisah), izin internet tetap terdaftar untuk keperluan verifikasi pembelian lewat Google Play Billing — bukan berarti data lain ikut dikirim ke mana pun.",
     "dataUsage": "Seluruh data pada bagian 01 diproses <strong>hanya di perangkat kamu</strong>, semata-mata untuk mendeteksi transaksi otomatis, menjalankan fitur yang kamu buka langsung, atau menampilkan iklan (versi gratis). Catat Yuk tidak membangun profil pengguna dari isi transaksi kamu dan tidak menjual data apapun. Notifikasi dari aplikasi di luar daftar yang dikenali langsung diabaikan saat itu juga; notifikasi dari aplikasi bank/e-wallet yang dikenali tetapi gagal dibaca hanya disimpan sebagai cuplikan tersamar (lihat bagian 01).",
@@ -208,7 +230,7 @@
       "Catat Yuk tidak memiliki server sendiri — tidak ada transaksi, saldo, atau data lain yang pernah diunggah ke infrastruktur kami, karena infrastruktur itu tidak ada.",
       "Menggunakan Google Mobile Ads SDK (AdMob) dan Google User Messaging Platform (UMP) untuk menampilkan iklan pada versi gratis dan mengelola persetujuan privasi pengguna di Uni Eropa/Inggris (GDPR/UK). Lewat SDK ini, Advertising ID dikirim ke Google untuk keperluan penayangan iklan. Kebijakan privasi Google dapat dibaca di <a class=\"text-primary hover:underline\" href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.",
       "Menggunakan Google Play Billing untuk memproses pembelian Pro — detail pembayaran (kartu, dll) ditangani sepenuhnya oleh Google Play, tidak pernah melewati atau tersimpan di Catat Yuk.",
-      "Menggunakan Firebase Crashlytics, Performance Monitoring, & Analytics (Google) untuk memantau stabilitas dan penggunaan aplikasi secara umum — data yang dikirim murni diagnostik teknis dan statistik penggunaan (log crash, performa, jumlah sesi), bukan data transaksi/keuangan kamu. Analytics baru aktif setelah kamu memberi persetujuan.",
+      "Menggunakan Firebase Crashlytics, Performance Monitoring, & Analytics (Google) untuk memantau stabilitas dan penggunaan aplikasi secara umum — data yang dikirim murni diagnostik teknis dan statistik penggunaan (log crash, performa, jumlah sesi), bukan data transaksi/keuangan kamu. Analytics aktif otomatis; di Uni Eropa/Inggris mengikuti status dialog privasi.",
       "Backup/restore data (opsional, lewat menu Pengaturan) menghasilkan 1 file JSON yang kamu simpan langsung ke penyimpanan perangkat atau bagikan sendiri lewat share sheet Android (mis. ke Google Drive) — sepenuhnya atas kendali dan pilihan kamu, bukan otomatis dari Catat Yuk. Pengecualian: sebelum Restore atau Reset, Catat Yuk menyimpan salinan pengaman otomatis (maksimal 2) di penyimpanan privat aplikasi supaya kamu bisa menekan Urungkan; salinan ini tidak dikirim ke mana pun dan terhapus saat aplikasi di-uninstall.",
       "Laporan notifikasi yang gagal dibaca (opsional) dikirim lewat aplikasi email pilihanmu hanya setelah kamu sendiri menekan tombol kirim di Pengaturan, ke alamat kontak developer. Isinya sudah disamarkan (lihat bagian 01) dan kamu bisa memeriksanya sebelum menekan kirim di aplikasi email."
     ],
